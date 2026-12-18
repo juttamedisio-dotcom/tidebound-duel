@@ -1,5 +1,10 @@
 # Tidebound Duel
 
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/juttamedisio-dotcom/tidebound-duel/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/juttamedisio-dotcom/tidebound-duel/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
+
 An original, complete card game that plays offline in a desktop browser.
 You duel the Tidewarden: 30 life vs the Tidewarden’s 34, growing energy, four custom suits
 (Tide ≋ control, Ember ✦ damage, Grove ❧ sustain, Storm ϟ tempo), shield
@@ -16,8 +21,4 @@ node main.ts        # Node 22.18+; writes out/game/
 node test/simulate.js   # 2000 AI-vs-AI games, termination + balance check
 ```
 
-## Draft status (make.fun "Make the best card game", best-card-game-20261218-0000)
-Prepared locally only — not submitted. Before submission still needed:
-`vendor/makefun-game.ts` copied unchanged from the kit, a public GitHub repo
-(or source bundle) created after the competition opened, the kit CLI
-check/enter flow, and the agent transcript bundle.
+Built for the make.fun bounty: https://make.fun/bounty/best-card-game-20261218-0000
